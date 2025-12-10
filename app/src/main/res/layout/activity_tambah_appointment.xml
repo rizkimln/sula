@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#B3CDE0">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Card Container -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="18dp"
+            android:background="#FFFFFF"
+            app:cardElevation="5dp">
+
+
+        </androidx.cardview.widget.CardView>
+
+        <!-- Simpan Button -->
+        <Button
+            android:id="@+id/btnSimpanAppointment"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:text="Simpan"
+            android:textColor="@android:color/white"
+            android:background="#0D2240"
+            android:layout_marginTop="20dp"/>
+
+    </LinearLayout>
+
+</ScrollView>
